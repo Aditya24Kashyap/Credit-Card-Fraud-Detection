@@ -12,6 +12,11 @@ Run the following command in terminal to install the required packages.
 ## Usage
 The notebook includes all the markdowns which explain the process. 
 
+## Tech Stack Used :-
+- Jupyter Notebook 
+- Python
+
+
 
 
 
